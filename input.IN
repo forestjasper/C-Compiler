@@ -1,0 +1,14 @@
+begin
+read(A,B);
+
+X:=A+B*5;
+
+write(X);
+
+while(A<10)
+A:=A+1;
+endwhile
+
+write(A);
+
+end
